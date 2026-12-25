@@ -2,7 +2,7 @@
     <img src="Image_README/github-profile-0.png">
 </div>
 <h4 align="center">
-    <strong>Tech Enthusiast 🤖 |Mechanical Engineering ⚙️ | Enginer IoT 🛠️ | Penetration Testing 🔍 | Cyber Scurity 🔒 | Wibu 🔥</strong>
+    <strong>Tech Enthusiast 🤖 | Mechanical Engineering ⚙️ | Enginer IoT 🛠️ | Penetration Testing 🔍 | Cyber Scurity 🔒 | Wibu 🔥</strong>
 </h4>
 
 ---
@@ -13,7 +13,7 @@
 <h3>🌐 Socials</h3>
 
 [![Sololearn](https://img.shields.io/badge/-Sololearn-3a464b?style=for-the-badge&logo=Sololearn)](https://www.sololearn.com/en/profile/33719532/?ref=app)
-[![Instagram](https://img.shields.io/badge/-Instagram-3a464b?style=for-the-badge&logo=Instagram)](https://www.instagram.com/fy7065seven?utm_source=qr&gwpx=NTQwZjNreGhicnhu)
+[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=Instagram)](https://www.instagram.com/fy7065seven?utm_source=qr&gwpx=NTQwZjNreGhicnhu)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](#)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/1329741776726265857)
 [![Myanimelist](https://img.shields.io/badge/Myanimelist-2E51A2?style=for-the-badge&logo=myanimelist&logoColor=white)](https://myanimelist.net/profile/Sapnap00000)
